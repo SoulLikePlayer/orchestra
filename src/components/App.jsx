@@ -1,9 +1,11 @@
 import React from "react"
+import Backlog from "./page/backlog"
+
 function App() {
 
   return (
     <>
-      <h1>Bienvenue sur Orchestra</h1>  
+      <Backlog/>
     </>
   )
 }
